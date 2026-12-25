@@ -9,7 +9,7 @@ The menu runs on [xtkit](https://github.com/XeTrinityz/xtkit), the kit my mods s
 The menu has a page for each part of the game.
 
 - Player: health, refills, speed and noclip, plus field of view, third person and a free camera.
-- Squad: keep your officers alive and on your side, heal and refill them, turn on any trait bonus, and manage your career's roster. Player Limit is here too.
+- Squad: keep your officers alive and on your side, heal and refill them, turn on trait bonuses, and manage your career's roster. Player Limit is here too.
 - Weapons: ammo, damage and handling, the whole armory in any mission, and the game's loadout screen anywhere.
 - World: a list of everyone and everything left to deal with, one-press buttons to wrap up a mission, enemies, doors, traps, game speed and markers.
 - Travel: teleport to anyone or anything in the mission, or to a spot you marked.

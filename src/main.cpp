@@ -7,6 +7,7 @@
 XT_MOD({
     .game = "Ready or Not",
     .version = MOD_VERSION,
+    .download = "https://www.nexusmods.com/readyornot/mods/10139",
     .pages = &tron::pages::Add,
     .loaded = &tron::pages::Loaded,
     .start = &tron::start::Start,
