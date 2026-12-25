@@ -60,7 +60,7 @@ The game keeps running while the menu is open. You can change the open key in Se
 
 ### Hotkeys
 
-With keyboard and mouse, point at a switch, slider, choice or button, press B and then the key you want, like F2 or Shift + F2. Backspace takes it off again. The key works with the menu open or closed, and a message says what it did. On a slider it goes between the normal value and yours.
+With keyboard and mouse, point at a switch, slider, choice or button, press B and then the key you want, like F2 or Shift + F2. You can also click the small keycap after its name. Backspace takes it off again. The key works with the menu open or closed, and a message says what it did. On a slider it goes between the normal value and yours.
 
 ## Settings and logs
 
