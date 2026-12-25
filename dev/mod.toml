@@ -1,0 +1,18 @@
+# What xtkit's dev/pack.py puts in the release zip.
+name = "That Ready or Not Mod"
+folder = "ReadyOrNot/Binaries/Win64"
+exe = "ReadyOrNotSteam-Win64-Shipping.exe"
+install = '''
+That Ready or Not Mod {version} for Ready or Not (Steam)
+
+1. Copy the ReadyOrNot folder from this zip into your Ready Or Not folder and let it merge.
+   You end up with winmm.dll next to ReadyOrNotSteam-Win64-Shipping.exe in ReadyOrNot\Binaries\Win64,
+   and plugins\ThatReadyorNotMod.asi beside it.
+   If another mod already gave you an ASI loader, keep yours and copy only the plugins folder.
+2. Start the game. Press F1 to open the menu, or press both sticks in on a controller.
+
+Settings, logs and save backups are kept in plugins\ThatReadyorNotMod.
+To remove the mod, delete plugins\ThatReadyorNotMod.asi and the plugins\ThatReadyorNotMod folder.
+Copy your backups out of plugins\ThatReadyorNotMod\saves first if you want to keep them.
+Delete winmm.dll too, unless another mod uses it.
+'''
